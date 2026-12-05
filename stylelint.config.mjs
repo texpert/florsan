@@ -8,13 +8,6 @@ const rules = { ...sassGuidelines.rules };
 
 delete rules['declaration-block-single-line-max-declarations'];
 
-for (const [name, value] of Object.entries(rules)) {
-    if (name.startsWith('@stylistic/')) {
-        delete rules[name];
-        rules[name.replace('@stylistic/', '@stylistic/scss/')] = value;
-    }
-}
-
 /** @type {import('stylelint').Config} */
 export default {
     // 2. Spread the original config
