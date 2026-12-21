@@ -253,20 +253,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@stylistic/stylelint-plugin@npm:^6.0.2":
-  version: 6.0.2
-  resolution: "@stylistic/stylelint-plugin@npm:6.0.2"
+"@stylistic/stylelint-plugin@npm:^6.1.0":
+  version: 6.1.0
+  resolution: "@stylistic/stylelint-plugin@npm:6.1.0"
   dependencies:
     "@csstools/css-parser-algorithms": "npm:^4.0.3"
     "@csstools/css-tokenizer": "npm:^4.0.3"
     "@csstools/media-query-list-parser": "npm:^5.0.3"
-    postcss: "npm:^8.5.33"
+    postcss: "npm:^8.5.35"
     postcss-selector-parser: "npm:^7.2.1"
     postcss-value-parser: "npm:^4.2.0"
     style-search: "npm:^0.1.0"
   peerDependencies:
     stylelint: ^18.1.0
-  checksum: 10c0/5377525905591732942aff675ad32ab4c2b6eeb7d84a3ac9a819e21ffa168185e0af1971a8ad78195b04fd25fa6b083904187c9d5122886527aed6b2c8399bdb
+  checksum: 10c0/0661297b127dd7e71ec393b52b754fee3bacbe0e8c129aa3183948a1d00ceabefec8b32d94745aab5756d8c9f06f501d258a3b9461155a4e6eb963d384d0b812
   languageName: node
   linkType: hard
 
@@ -599,7 +599,7 @@ __metadata:
   resolution: "florsan@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
-    "@stylistic/stylelint-plugin": "npm:^6.0.2"
+    "@stylistic/stylelint-plugin": "npm:^6.1.0"
     eslint: "npm:^10.17.0"
     globals: "npm:17.15.0"
     postcss: "npm:^8.5.35"
