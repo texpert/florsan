@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 ruby file: '.tool-versions'
 
 # Reduces boot times through caching; required in config/boot.rb
-gem 'bootsnap', '>= 1.26.1', require: false
+gem 'bootsnap', '>= 1.27.1', require: false
 # CAMALEON_CMS_PATH sources the CMS from a local checkout instead of the released gem, which is how
 # the reusable workflow (.github/workflows/core_compat.yml) runs this suite against an
 # unreleased camaleon_cms commit. The committed Gemfile.lock belongs to the released gem: after a

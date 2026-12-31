@@ -110,7 +110,7 @@ GEM
     benchmark-ips (2.15.1)
     bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.27.0)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -480,7 +480,7 @@ PLATFORMS
 
 DEPENDENCIES
   benchmark-ips (>= 2.15.1)
-  bootsnap (>= 1.26.1)
+  bootsnap (>= 1.27.1)
   brakeman
   bundler-audit
   camaleon_cms (>= 2.9.4)
